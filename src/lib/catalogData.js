@@ -1,0 +1,328 @@
+// IntegrowTech service catalogue, growth packages and contact details.
+// Sources: IntegrowTech service posters (GMB, Social Media, E-commerce, TalentBizz,
+// Silver / Golden / Platinum / Monsoon packages) and the seeded service data.
+
+export const CATALOG_CONTACT = {
+  phone: '+91 87889 28766',
+  altPhone: '93226 02796',
+  website: 'www.integrowtech.in',
+  url: 'https://www.integrowtech.in',
+}
+
+export const SERVICE_CATEGORIES = [
+  { id: 'all', label: 'All services', icon: 'sparkles' },
+  { id: 'google', label: 'Google & Local', icon: 'mapPin' },
+  { id: 'social', label: 'Social Media', icon: 'share' },
+  { id: 'ecommerce', label: 'E-commerce', icon: 'cart' },
+  { id: 'talentbizz', label: 'TalentBizz · HR', icon: 'briefcase' },
+  { id: 'web', label: 'Websites', icon: 'code' },
+  { id: 'creative', label: 'Creative & Shoots', icon: 'camera' },
+  { id: 'ads', label: 'Ads & Growth', icon: 'megaphone' },
+  { id: 'automation', label: 'Automation', icon: 'zap' },
+]
+
+export const SERVICES = [
+  {
+    id: 'gmb',
+    name: 'Google Business Profile (GMB)',
+    category: 'google',
+    icon: 'mapPin',
+    tone: 'indigo',
+    badge: 'Most requested',
+    tagline: 'Be found first on Google Maps & Search.',
+    description:
+      'Create, verify and optimise your Google Business Profile so nearby customers see you, trust you and call you first.',
+    features: [
+      'Profile creation & Google verification',
+      'Business categories, hours & service areas',
+      'Photos, posts, updates & Q&A handling',
+      'Review management & smart replies',
+      'Local SEO & Maps ranking boost',
+      'Monthly performance insights',
+    ],
+    priceFrom: 3000,
+    unit: 'one-time setup',
+    tags: ['gmb', 'gbp', 'google', 'maps', 'local seo', 'reviews', 'verification', 'profile'],
+  },
+  {
+    id: 'social',
+    name: 'Social Media Management',
+    category: 'social',
+    icon: 'share',
+    tone: 'rose',
+    tagline: 'Consistent, creative content that grows your audience.',
+    description:
+      'End-to-end handling of your Instagram, Facebook and social channels — from content ideas and design to reels, posting and boosting.',
+    features: [
+      'Full social media account handling',
+      '6–15 eye-catching graphics every month',
+      '4–12 creative reels every month',
+      '2–4 boosting campaigns to reach more people',
+      'Professional face model for your brand',
+      'Dedicated account manager & content calendar',
+    ],
+    priceFrom: 2000,
+    unit: 'per month',
+    tags: ['social', 'media', 'instagram', 'facebook', 'reels', 'graphics', 'boosting', 'face model', 'content', 'handle'],
+  },
+  {
+    id: 'ecommerce',
+    name: 'E-commerce Solutions',
+    category: 'ecommerce',
+    icon: 'cart',
+    tone: 'amber',
+    tagline: 'Sell online with a store built to convert.',
+    description:
+      'Complete e-commerce setup for your business — store design, product cataloguing, payments, shipping and marketplace onboarding.',
+    features: [
+      'Online store setup (Shopify / WooCommerce)',
+      'Product catalogue & image uploads',
+      'Payment gateway & shipping setup',
+      'Amazon, Flipkart & Meesho onboarding',
+      'Store design & conversion optimisation',
+      'Order & inventory workflow setup',
+    ],
+    priceFrom: 25000,
+    unit: 'one-time setup',
+    tags: ['ecommerce', 'e-commerce', 'online store', 'shopify', 'woocommerce', 'amazon', 'flipkart', 'meesho', 'products', 'payment', 'cart'],
+  },
+  {
+    id: 'talentbizz',
+    name: 'TalentBizz',
+    category: 'talentbizz',
+    icon: 'briefcase',
+    tone: 'violet',
+    badge: 'Our app',
+    tagline: 'HR, jobs & attendance — all in one app.',
+    description:
+      'TalentBizz is our HR and job platform for businesses that hire and manage teams. Post jobs, shortlist candidates and run hiring from one dashboard — with an attendance system that tracks your staff every working day.',
+    features: [
+      'Job postings & candidate sourcing',
+      'Applicant tracking & hiring pipeline',
+      'Employee onboarding & records',
+      'Attendance tracking for your team',
+      'Shift, leave & holiday management',
+      'Ready-to-use HR reports & exports',
+    ],
+    priceFrom: null,
+    unit: 'custom plans · book a demo',
+    tags: ['talentbizz', 'talent bizz', 'hr', 'jobs', 'hiring', 'attendance', 'hrms', 'employees', 'payroll', 'recruitment', 'app', 'leave'],
+    highlights: ['Jobs & hiring', 'Employee records', 'Attendance tracker', 'HR reports'],
+  },
+  {
+    id: 'website',
+    name: 'Website Development',
+    category: 'web',
+    icon: 'code',
+    tone: 'sky',
+    tagline: 'Fast, responsive websites that turn visitors into customers.',
+    description:
+      'Professional websites designed for your brand — mobile-friendly, SEO-ready and built to bring in enquiries.',
+    features: [
+      'Domain & hosting setup',
+      'Responsive business website',
+      'Landing pages that convert',
+      'SEO-friendly structure & speed',
+      'Contact, WhatsApp & enquiry forms',
+      'Maintenance & ongoing support',
+    ],
+    priceFrom: 8000,
+    unit: 'one-time · from',
+    tags: ['website', 'web', 'domain', 'hosting', 'seo', 'landing page', 'development'],
+  },
+  {
+    id: 'photoshoot',
+    name: 'Photoshoot & Video Production',
+    category: 'creative',
+    icon: 'camera',
+    tone: 'fuchsia',
+    tagline: 'Photos, videos and reels that make your brand stand out.',
+    description:
+      'High-quality shoots for your business, products and team — turned into scroll-stopping photos and reels.',
+    features: [
+      'Business & product photoshoot',
+      'High-quality videoshoot',
+      'Short-form reels & edits',
+      'Face model & brand shoots',
+      'Content shoot day planning',
+      'Ready-to-post exports',
+    ],
+    priceFrom: 4000,
+    unit: 'per session',
+    tags: ['photoshoot', 'photos', 'videoshoot', 'video', 'reels', 'shoot', 'camera', 'production'],
+  },
+  {
+    id: 'posters',
+    name: 'Posters & Creative Design',
+    category: 'creative',
+    icon: 'palette',
+    tone: 'amber',
+    tagline: 'Eye-catching posters & creatives for your business.',
+    description:
+      'On-brand posters, social creatives and offer campaigns designed to stop the scroll and promote your business.',
+    features: [
+      'Custom posters & social creatives',
+      'Festival & offer creatives',
+      'Brand colors, fonts & templates',
+      'Print-ready files',
+      'Fast revisions',
+      'Bulk monthly design packs',
+    ],
+    priceFrom: 500,
+    unit: 'per design',
+    tags: ['posters', 'graphics', 'creative', 'design', 'branding'],
+  },
+  {
+    id: 'seo',
+    name: 'Local SEO',
+    category: 'google',
+    icon: 'search',
+    tone: 'emerald',
+    tagline: 'Rank higher in local search & attract nearby customers.',
+    description:
+      'Improve how your business shows up for nearby searches on Google and Maps, and turn that visibility into calls and visits.',
+    features: [
+      'Google Maps ranking improvements',
+      'Local keyword & competitor research',
+      'Listings & citations cleanup',
+      'On-page local optimisation',
+      'Review signals & reputation',
+      'Monthly rank & insights report',
+    ],
+    priceFrom: 2000,
+    unit: 'per year',
+    tags: ['seo', 'local seo', 'google', 'maps', 'ranking', 'search'],
+  },
+  {
+    id: 'reviews',
+    name: 'Review Management',
+    category: 'google',
+    icon: 'star',
+    tone: 'amber',
+    tagline: 'More positive reviews. Stronger reputation.',
+    description:
+      'Get more happy customers to leave reviews and respond to every review like a pro to build trust.',
+    features: [
+      'Review generation strategy',
+      'QR review cards & WhatsApp asks',
+      'Reply writing & management',
+      'Reputation monitoring',
+      'Review insights & reporting',
+    ],
+    priceFrom: 2000,
+    unit: 'per year',
+    tags: ['reviews', 'rating', 'reputation', 'google', 'feedback', 'qr'],
+  },
+  {
+    id: 'ads',
+    name: 'Digital Marketing & Ads',
+    category: 'ads',
+    icon: 'megaphone',
+    tone: 'rose',
+    tagline: 'Targeted campaigns that bring qualified leads.',
+    description:
+      'Plan, design and run paid campaigns on Instagram, Facebook and Google that reach the right audience and bring enquiries.',
+    features: [
+      'Meta (Instagram + Facebook) ads',
+      'Google Ads setup & management',
+      'Audience research & targeting',
+      'Ad creatives & copywriting',
+      'Campaign optimisation & A/B testing',
+      'Transparent monthly performance reports',
+    ],
+    priceFrom: 5000,
+    unit: 'per month',
+    tags: ['ads', 'marketing', 'meta', 'google ads', 'campaign', 'leads', 'boosting', 'digital marketing'],
+  },
+  {
+    id: 'automation',
+    name: 'Business Automation',
+    category: 'automation',
+    icon: 'zap',
+    tone: 'cyan',
+    tagline: 'Save hours with WhatsApp & CRM automations.',
+    description:
+      'Connect your leads, follow-ups and reviews with simple automations so no enquiry slips through.',
+    features: [
+      'WhatsApp automation & quick replies',
+      'CRM setup & sales pipeline',
+      'Review auto-reply flows',
+      'Lead capture forms & follow-ups',
+      'Reminder & notification workflows',
+    ],
+    priceFrom: 6000,
+    unit: 'one-time setup',
+    tags: ['automation', 'whatsapp', 'crm', 'workflow', 'leads'],
+  },
+]
+
+export const GROWTH_PACKAGES = [
+  {
+    id: 'silver',
+    name: 'Silver',
+    tone: 'slate',
+    icon: 'shield',
+    tagline: 'Everything your business needs to stay visible & grow online!',
+    price: 12000,
+    billing: 'per month',
+    features: ['Google My Business', 'Social Media Handling', '6 Graphics', '4 Reels'],
+    note: 'No boosting included',
+  },
+  {
+    id: 'golden',
+    name: 'Golden',
+    tone: 'amber',
+    icon: 'star',
+    tagline: 'Drive more engagement and get results.',
+    price: 15000,
+    billing: 'package price',
+    features: ['Google Business Profile', '10 Graphics', '6 Reels', '2 Boosting'],
+  },
+  {
+    id: 'platinum',
+    name: 'Platinum',
+    tone: 'indigo',
+    icon: 'sparkles',
+    badge: 'Most popular',
+    tagline: 'Smart strategies. Stunning content. Stronger results.',
+    price: 23000,
+    billing: 'package price',
+    features: ['GMB Profile Opening', '15 Graphics', '12 Reels', '4 Boosting', 'Face Model'],
+    note: 'More visibility · engagement · trust · sales',
+  },
+  {
+    id: 'monsoon',
+    name: 'Monsoon Offer',
+    tone: 'blue',
+    icon: 'rocket',
+    badge: 'Save ₹10,000',
+    featured: true,
+    tagline: 'More visibility. More customers. More growth.',
+    price: 25000,
+    originalPrice: 35000,
+    billing: 'all services for 1 year',
+    features: [
+      'Google Verification',
+      'Photoshoot / Videoshoot',
+      'Domain',
+      'Website Development',
+      'Posters',
+      'Review Management',
+      'Account Manager',
+      'Local SEO',
+      'Social Media Handle',
+    ],
+  },
+]
+
+export const serviceCategoryLabel = (id) =>
+  SERVICE_CATEGORIES.find((category) => category.id === id)?.label || 'Service'
+
+export const matchesServiceSearch = (service, query) => {
+  const q = query.trim().toLowerCase()
+  if (!q) return true
+  const haystack = [service.name, service.tagline, service.description, ...(service.tags || []), ...(service.features || [])]
+    .join(' ')
+    .toLowerCase()
+  return q.split(/\s+/).every((word) => haystack.includes(word))
+}
